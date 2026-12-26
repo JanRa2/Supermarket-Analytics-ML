@@ -1,0 +1,535 @@
+Date,Product line,Sales,Quantity,Transactions,Day,Month,Day_of_Week
+2019-01-01,Electronic accessories,1382.745,18,3,1,1,Tuesday
+2019-01-02,Electronic accessories,138.663,6,1,2,1,Wednesday
+2019-01-03,Electronic accessories,0.0,0,0,3,1,Thursday
+2019-01-04,Electronic accessories,705.621,10,2,4,1,Friday
+2019-01-05,Electronic accessories,690.018,7,1,5,1,Saturday
+2019-01-06,Electronic accessories,0.0,0,0,6,1,Sunday
+2019-01-07,Electronic accessories,326.424,4,1,7,1,Monday
+2019-01-08,Electronic accessories,461.67449999999997,7,2,8,1,Tuesday
+2019-01-09,Electronic accessories,708.3195,7,1,9,1,Wednesday
+2019-01-10,Electronic accessories,450.52349999999996,9,2,10,1,Thursday
+2019-01-11,Electronic accessories,0.0,0,0,11,1,Friday
+2019-01-12,Electronic accessories,1700.1390000000001,18,2,12,1,Saturday
+2019-01-13,Electronic accessories,585.123,16,2,13,1,Sunday
+2019-01-14,Electronic accessories,875.1015,16,2,14,1,Monday
+2019-01-15,Electronic accessories,1559.166,24,3,15,1,Tuesday
+2019-01-16,Electronic accessories,0.0,0,0,16,1,Wednesday
+2019-01-17,Electronic accessories,0.0,0,0,17,1,Thursday
+2019-01-18,Electronic accessories,138.1275,5,1,18,1,Friday
+2019-01-19,Electronic accessories,708.204,21,4,19,1,Saturday
+2019-01-20,Electronic accessories,0.0,0,0,20,1,Sunday
+2019-01-21,Electronic accessories,0.0,0,0,21,1,Monday
+2019-01-22,Electronic accessories,0.0,0,0,22,1,Tuesday
+2019-01-23,Electronic accessories,768.1695,10,3,23,1,Wednesday
+2019-01-24,Electronic accessories,1477.98,33,4,24,1,Thursday
+2019-01-25,Electronic accessories,247.8735,9,1,25,1,Friday
+2019-01-26,Electronic accessories,1019.9594999999999,14,2,26,1,Saturday
+2019-01-27,Electronic accessories,565.908,11,2,27,1,Sunday
+2019-01-28,Electronic accessories,546.3779999999999,24,3,28,1,Monday
+2019-01-29,Electronic accessories,657.51,11,2,29,1,Tuesday
+2019-01-30,Electronic accessories,751.0649999999999,15,3,30,1,Wednesday
+2019-01-31,Electronic accessories,2366.595,38,7,31,1,Thursday
+2019-02-01,Electronic accessories,218.0115,9,1,1,2,Friday
+2019-02-02,Electronic accessories,416.59799999999996,13,2,2,2,Saturday
+2019-02-03,Electronic accessories,0.0,0,0,3,2,Sunday
+2019-02-04,Electronic accessories,809.0775,15,3,4,2,Monday
+2019-02-05,Electronic accessories,43.869,2,1,5,2,Tuesday
+2019-02-06,Electronic accessories,558.81,16,2,6,2,Wednesday
+2019-02-07,Electronic accessories,2260.545,37,6,7,2,Thursday
+2019-02-08,Electronic accessories,0.0,0,0,8,2,Friday
+2019-02-09,Electronic accessories,334.845,9,2,9,2,Saturday
+2019-02-10,Electronic accessories,1091.1075,19,3,10,2,Sunday
+2019-02-11,Electronic accessories,0.0,0,0,11,2,Monday
+2019-02-12,Electronic accessories,287.9415,6,2,12,2,Tuesday
+2019-02-13,Electronic accessories,216.111,5,2,13,2,Wednesday
+2019-02-14,Electronic accessories,836.304,8,1,14,2,Thursday
+2019-02-15,Electronic accessories,1282.1444999999999,20,3,15,2,Friday
+2019-02-16,Electronic accessories,63.2625,5,1,16,2,Saturday
+2019-02-17,Electronic accessories,1094.5935,24,4,17,2,Sunday
+2019-02-18,Electronic accessories,129.6015,2,2,18,2,Monday
+2019-02-19,Electronic accessories,1995.0104999999999,26,3,19,2,Tuesday
+2019-02-20,Electronic accessories,0.0,0,0,20,2,Wednesday
+2019-02-21,Electronic accessories,298.116,3,1,21,2,Thursday
+2019-02-22,Electronic accessories,182.91,10,1,22,2,Friday
+2019-02-23,Electronic accessories,839.9895,17,2,23,2,Saturday
+2019-02-24,Electronic accessories,682.5,20,2,24,2,Sunday
+2019-02-25,Electronic accessories,1481.4344999999998,22,4,25,2,Monday
+2019-02-26,Electronic accessories,669.2909999999999,8,2,26,2,Tuesday
+2019-02-27,Electronic accessories,785.2845,8,2,27,2,Wednesday
+2019-02-28,Electronic accessories,785.547,9,2,28,2,Thursday
+2019-03-01,Electronic accessories,564.165,13,2,1,3,Friday
+2019-03-02,Electronic accessories,1174.9395,19,4,2,3,Saturday
+2019-03-03,Electronic accessories,1562.085,31,4,3,3,Sunday
+2019-03-04,Electronic accessories,213.57000000000002,10,2,4,3,Monday
+2019-03-05,Electronic accessories,246.6765,3,1,5,3,Tuesday
+2019-03-06,Electronic accessories,352.17,14,2,6,3,Wednesday
+2019-03-07,Electronic accessories,493.017,10,2,7,3,Thursday
+2019-03-08,Electronic accessories,182.238,6,2,8,3,Friday
+2019-03-09,Electronic accessories,980.0070000000001,14,3,9,3,Saturday
+2019-03-10,Electronic accessories,148.5855,3,2,10,3,Sunday
+2019-03-11,Electronic accessories,181.0725,5,1,11,3,Monday
+2019-03-12,Electronic accessories,226.20149999999998,9,2,12,3,Tuesday
+2019-03-13,Electronic accessories,0.0,0,0,13,3,Wednesday
+2019-03-14,Electronic accessories,2136.246,40,6,14,3,Thursday
+2019-03-15,Electronic accessories,241.458,4,1,15,3,Friday
+2019-03-16,Electronic accessories,401.688,4,1,16,3,Saturday
+2019-03-17,Electronic accessories,0.0,0,0,17,3,Sunday
+2019-03-18,Electronic accessories,214.998,4,1,18,3,Monday
+2019-03-19,Electronic accessories,1729.2555,25,5,19,3,Tuesday
+2019-03-20,Electronic accessories,469.413,6,1,20,3,Wednesday
+2019-03-21,Electronic accessories,988.9425,16,3,21,3,Thursday
+2019-03-22,Electronic accessories,99.9075,1,1,22,3,Friday
+2019-03-23,Electronic accessories,771.435,10,1,23,3,Saturday
+2019-03-24,Electronic accessories,681.975,10,1,24,3,Sunday
+2019-03-25,Electronic accessories,1144.4685,22,4,25,3,Monday
+2019-03-26,Electronic accessories,851.5815,12,3,26,3,Tuesday
+2019-03-27,Electronic accessories,116.907,2,1,27,3,Wednesday
+2019-03-28,Electronic accessories,341.34450000000004,10,2,28,3,Thursday
+2019-03-29,Electronic accessories,985.6980000000001,14,2,29,3,Friday
+2019-03-30,Electronic accessories,643.293,8,2,30,3,Saturday
+2019-01-01,Fashion accessories,621.243,9,1,1,1,Tuesday
+2019-01-02,Fashion accessories,593.3865000000001,11,2,2,1,Wednesday
+2019-01-03,Fashion accessories,0.0,0,0,3,1,Thursday
+2019-01-04,Fashion accessories,288.582,4,1,4,1,Friday
+2019-01-05,Fashion accessories,523.236,11,4,5,1,Saturday
+2019-01-06,Fashion accessories,655.9455,11,2,6,1,Sunday
+2019-01-07,Fashion accessories,967.5225,13,2,7,1,Monday
+2019-01-08,Fashion accessories,1379.574,27,4,8,1,Tuesday
+2019-01-09,Fashion accessories,976.479,20,3,9,1,Wednesday
+2019-01-10,Fashion accessories,586.971,7,1,10,1,Thursday
+2019-01-11,Fashion accessories,94.1745,1,1,11,1,Friday
+2019-01-12,Fashion accessories,1372.1295,29,3,12,1,Saturday
+2019-01-13,Fashion accessories,203.7105,3,2,13,1,Sunday
+2019-01-14,Fashion accessories,1172.031,19,3,14,1,Monday
+2019-01-15,Fashion accessories,154.392,2,1,15,1,Tuesday
+2019-01-16,Fashion accessories,218.60999999999999,5,2,16,1,Wednesday
+2019-01-17,Fashion accessories,0.0,0,0,17,1,Thursday
+2019-01-18,Fashion accessories,834.2355,16,3,18,1,Friday
+2019-01-19,Fashion accessories,624.33,6,1,19,1,Saturday
+2019-01-20,Fashion accessories,667.8,16,2,20,1,Sunday
+2019-01-21,Fashion accessories,0.0,0,0,21,1,Monday
+2019-01-22,Fashion accessories,0.0,0,0,22,1,Tuesday
+2019-01-23,Fashion accessories,460.30949999999996,13,3,23,1,Wednesday
+2019-01-24,Fashion accessories,1021.7549999999999,11,2,24,1,Thursday
+2019-01-25,Fashion accessories,780.5699999999999,14,5,25,1,Friday
+2019-01-26,Fashion accessories,866.1345,20,6,26,1,Saturday
+2019-01-27,Fashion accessories,909.9195,16,2,27,1,Sunday
+2019-01-28,Fashion accessories,125.055,5,1,28,1,Monday
+2019-01-29,Fashion accessories,1188.726,19,3,29,1,Tuesday
+2019-01-30,Fashion accessories,0.0,0,0,30,1,Wednesday
+2019-01-31,Fashion accessories,2058.294,28,4,31,1,Thursday
+2019-02-01,Fashion accessories,0.0,0,0,1,2,Friday
+2019-02-02,Fashion accessories,1216.53,23,4,2,2,Saturday
+2019-02-03,Fashion accessories,460.824,6,2,3,2,Sunday
+2019-02-04,Fashion accessories,355.53,6,2,4,2,Monday
+2019-02-05,Fashion accessories,177.744,3,2,5,2,Tuesday
+2019-02-06,Fashion accessories,468.13199999999995,8,2,6,2,Wednesday
+2019-02-07,Fashion accessories,1296.5925,21,4,7,2,Thursday
+2019-02-08,Fashion accessories,2115.8759999999997,22,4,8,2,Friday
+2019-02-09,Fashion accessories,652.7115,10,2,9,2,Saturday
+2019-02-10,Fashion accessories,1250.1405,24,3,10,2,Sunday
+2019-02-11,Fashion accessories,652.26,10,1,11,2,Monday
+2019-02-12,Fashion accessories,851.8755,9,2,12,2,Tuesday
+2019-02-13,Fashion accessories,515.8965000000001,14,3,13,2,Wednesday
+2019-02-14,Fashion accessories,0.0,0,0,14,2,Thursday
+2019-02-15,Fashion accessories,1995.1470000000002,23,4,15,2,Friday
+2019-02-16,Fashion accessories,1412.4495,21,4,16,2,Saturday
+2019-02-17,Fashion accessories,142.947,3,1,17,2,Sunday
+2019-02-18,Fashion accessories,933.492,10,2,18,2,Monday
+2019-02-19,Fashion accessories,206.808,2,1,19,2,Tuesday
+2019-02-20,Fashion accessories,0.0,0,0,20,2,Wednesday
+2019-02-21,Fashion accessories,323.21099999999996,5,2,21,2,Thursday
+2019-02-22,Fashion accessories,955.374,25,4,22,2,Friday
+2019-02-23,Fashion accessories,0.0,0,0,23,2,Saturday
+2019-02-24,Fashion accessories,175.917,2,1,24,2,Sunday
+2019-02-25,Fashion accessories,800.9925000000001,9,2,25,2,Monday
+2019-02-26,Fashion accessories,267.9915,3,2,26,2,Tuesday
+2019-02-27,Fashion accessories,1154.2545,24,4,27,2,Wednesday
+2019-02-28,Fashion accessories,627.165,12,2,28,2,Thursday
+2019-03-01,Fashion accessories,1433.67,20,3,1,3,Friday
+2019-03-02,Fashion accessories,570.6855,8,2,2,3,Saturday
+2019-03-03,Fashion accessories,48.7305,1,1,3,3,Sunday
+2019-03-04,Fashion accessories,462.672,9,1,4,3,Monday
+2019-03-05,Fashion accessories,519.351,12,3,5,3,Tuesday
+2019-03-06,Fashion accessories,104.832,2,1,6,3,Wednesday
+2019-03-07,Fashion accessories,69.09,4,1,7,3,Thursday
+2019-03-08,Fashion accessories,718.5675,15,2,8,3,Friday
+2019-03-09,Fashion accessories,2010.897,24,4,9,3,Saturday
+2019-03-10,Fashion accessories,328.188,5,2,10,3,Sunday
+2019-03-11,Fashion accessories,397.614,4,1,11,3,Monday
+2019-03-12,Fashion accessories,0.0,0,0,12,3,Tuesday
+2019-03-13,Fashion accessories,395.451,15,4,13,3,Wednesday
+2019-03-14,Fashion accessories,1121.9144999999999,21,3,14,3,Thursday
+2019-03-15,Fashion accessories,263.50800000000004,12,2,15,3,Friday
+2019-03-16,Fashion accessories,408.492,4,1,16,3,Saturday
+2019-03-17,Fashion accessories,369.495,10,1,17,3,Sunday
+2019-03-18,Fashion accessories,150.6225,2,2,18,3,Monday
+2019-03-19,Fashion accessories,1819.398,28,4,19,3,Tuesday
+2019-03-20,Fashion accessories,989.1315,13,3,20,3,Wednesday
+2019-03-21,Fashion accessories,0.0,0,0,21,3,Thursday
+2019-03-22,Fashion accessories,75.054,4,1,22,3,Friday
+2019-03-23,Fashion accessories,1035.8145,15,3,23,3,Saturday
+2019-03-24,Fashion accessories,370.125,6,1,24,3,Sunday
+2019-03-25,Fashion accessories,401.73,5,1,25,3,Monday
+2019-03-26,Fashion accessories,236.1765,5,3,26,3,Tuesday
+2019-03-27,Fashion accessories,943.299,9,1,27,3,Wednesday
+2019-03-28,Fashion accessories,620.8965,10,2,28,3,Thursday
+2019-03-29,Fashion accessories,0.0,0,0,29,3,Friday
+2019-03-30,Fashion accessories,85.512,8,1,30,3,Saturday
+2019-01-01,Food and beverages,1066.023,18,2,1,1,Tuesday
+2019-01-02,Food and beverages,262.458,6,1,2,1,Wednesday
+2019-01-03,Food and beverages,0.0,0,0,3,1,Thursday
+2019-01-04,Food and beverages,0.0,0,0,4,1,Friday
+2019-01-05,Food and beverages,74.76,1,1,5,1,Saturday
+2019-01-06,Food and beverages,1154.475,15,2,6,1,Sunday
+2019-01-07,Food and beverages,460.131,7,2,7,1,Monday
+2019-01-08,Food and beverages,2473.0335,40,5,8,1,Tuesday
+2019-01-09,Food and beverages,0.0,0,0,9,1,Wednesday
+2019-01-10,Food and beverages,477.1305,9,1,10,1,Thursday
+2019-01-11,Food and beverages,883.89,27,4,11,1,Friday
+2019-01-12,Food and beverages,0.0,0,0,12,1,Saturday
+2019-01-13,Food and beverages,240.387,6,2,13,1,Sunday
+2019-01-14,Food and beverages,1282.869,17,4,14,1,Monday
+2019-01-15,Food and beverages,267.477,7,2,15,1,Tuesday
+2019-01-16,Food and beverages,1378.377,18,2,16,1,Wednesday
+2019-01-17,Food and beverages,1112.1390000000001,14,3,17,1,Thursday
+2019-01-18,Food and beverages,166.236,8,1,18,1,Friday
+2019-01-19,Food and beverages,1220.646,26,4,19,1,Saturday
+2019-01-20,Food and beverages,0.0,0,0,20,1,Sunday
+2019-01-21,Food and beverages,320.9955,6,3,21,1,Monday
+2019-01-22,Food and beverages,151.515,5,1,22,1,Tuesday
+2019-01-23,Food and beverages,1555.6905,31,4,23,1,Wednesday
+2019-01-24,Food and beverages,0.0,0,0,24,1,Thursday
+2019-01-25,Food and beverages,820.4385,12,2,25,1,Friday
+2019-01-26,Food and beverages,960.4454999999999,12,4,26,1,Saturday
+2019-01-27,Food and beverages,1083.2849999999999,12,2,27,1,Sunday
+2019-01-28,Food and beverages,84.7455,7,1,28,1,Monday
+2019-01-29,Food and beverages,529.515,6,1,29,1,Tuesday
+2019-01-30,Food and beverages,1543.8675,15,2,30,1,Wednesday
+2019-01-31,Food and beverages,0.0,0,0,31,1,Thursday
+2019-02-01,Food and beverages,625.8315,11,2,1,2,Friday
+2019-02-02,Food and beverages,1149.4665,28,4,2,2,Saturday
+2019-02-03,Food and beverages,1983.555,32,5,3,2,Sunday
+2019-02-04,Food and beverages,169.18650000000002,5,2,4,2,Monday
+2019-02-05,Food and beverages,794.745,16,3,5,2,Tuesday
+2019-02-06,Food and beverages,661.6995000000001,14,3,6,2,Wednesday
+2019-02-07,Food and beverages,1128.099,26,3,7,2,Thursday
+2019-02-08,Food and beverages,0.0,0,0,8,2,Friday
+2019-02-09,Food and beverages,453.62100000000004,14,4,9,2,Saturday
+2019-02-10,Food and beverages,234.0975,5,1,10,2,Sunday
+2019-02-11,Food and beverages,1747.2,20,2,11,2,Monday
+2019-02-12,Food and beverages,914.55,10,1,12,2,Tuesday
+2019-02-13,Food and beverages,31.227,2,1,13,2,Wednesday
+2019-02-14,Food and beverages,499.10699999999997,12,2,14,2,Thursday
+2019-02-15,Food and beverages,1107.225,15,3,15,2,Friday
+2019-02-16,Food and beverages,182.427,7,1,16,2,Saturday
+2019-02-17,Food and beverages,1158.4965,16,3,17,2,Sunday
+2019-02-18,Food and beverages,0.0,0,0,18,2,Monday
+2019-02-19,Food and beverages,1105.545,13,2,19,2,Tuesday
+2019-02-20,Food and beverages,1511.3595,25,5,20,2,Wednesday
+2019-02-21,Food and beverages,0.0,0,0,21,2,Thursday
+2019-02-22,Food and beverages,31.9305,1,1,22,2,Friday
+2019-02-23,Food and beverages,994.9590000000001,12,4,23,2,Saturday
+2019-02-24,Food and beverages,222.012,8,1,24,2,Sunday
+2019-02-25,Food and beverages,628.7505000000001,8,3,25,2,Monday
+2019-02-26,Food and beverages,384.2685,15,2,26,2,Tuesday
+2019-02-27,Food and beverages,1773.093,28,3,27,2,Wednesday
+2019-02-28,Food and beverages,507.906,6,1,28,2,Thursday
+2019-03-01,Food and beverages,370.944,5,2,1,3,Friday
+2019-03-02,Food and beverages,279.384,4,1,2,3,Saturday
+2019-03-03,Food and beverages,953.2529999999999,18,2,3,3,Sunday
+2019-03-04,Food and beverages,1142.652,12,2,4,3,Monday
+2019-03-05,Food and beverages,1032.045,16,3,5,3,Tuesday
+2019-03-06,Food and beverages,456.288,7,1,6,3,Wednesday
+2019-03-07,Food and beverages,209.559,2,1,7,3,Thursday
+2019-03-08,Food and beverages,254.9925,11,3,8,3,Friday
+2019-03-09,Food and beverages,1459.1115,14,2,9,3,Saturday
+2019-03-10,Food and beverages,388.99350000000004,17,3,10,3,Sunday
+2019-03-11,Food and beverages,294.651,6,1,11,3,Monday
+2019-03-12,Food and beverages,800.4359999999999,11,2,12,3,Tuesday
+2019-03-13,Food and beverages,621.474,12,2,13,3,Wednesday
+2019-03-14,Food and beverages,1310.652,20,3,14,3,Thursday
+2019-03-15,Food and beverages,0.0,0,0,15,3,Friday
+2019-03-16,Food and beverages,1163.6625,14,2,16,3,Saturday
+2019-03-17,Food and beverages,23.751,1,1,17,3,Sunday
+2019-03-18,Food and beverages,0.0,0,0,18,3,Monday
+2019-03-19,Food and beverages,175.014,2,1,19,3,Tuesday
+2019-03-20,Food and beverages,504.47249999999997,9,4,20,3,Wednesday
+2019-03-21,Food and beverages,360.927,6,1,21,3,Thursday
+2019-03-22,Food and beverages,296.94,5,1,22,3,Friday
+2019-03-23,Food and beverages,631.6065,9,2,23,3,Saturday
+2019-03-24,Food and beverages,321.111,9,1,24,3,Sunday
+2019-03-25,Food and beverages,481.047,10,2,25,3,Monday
+2019-03-26,Food and beverages,154.1295,9,1,26,3,Tuesday
+2019-03-27,Food and beverages,888.4785,18,5,27,3,Wednesday
+2019-03-28,Food and beverages,1193.073,21,5,28,3,Thursday
+2019-03-29,Food and beverages,0.0,0,0,29,3,Friday
+2019-03-30,Food and beverages,805.308,10,2,30,3,Saturday
+2019-01-01,Health and beauty,132.027,2,1,1,1,Tuesday
+2019-01-02,Health and beauty,359.205,10,1,2,1,Wednesday
+2019-01-03,Health and beauty,1230.012,25,5,3,1,Thursday
+2019-01-04,Health and beauty,110.0925,5,1,4,1,Friday
+2019-01-05,Health and beauty,1128.813,14,2,5,1,Saturday
+2019-01-06,Health and beauty,760.4415,9,1,6,1,Sunday
+2019-01-07,Health and beauty,0.0,0,0,7,1,Monday
+2019-01-08,Health and beauty,0.0,0,0,8,1,Tuesday
+2019-01-09,Health and beauty,0.0,0,0,9,1,Wednesday
+2019-01-10,Health and beauty,76.146,2,1,10,1,Thursday
+2019-01-11,Health and beauty,0.0,0,0,11,1,Friday
+2019-01-12,Health and beauty,148.5855,3,2,12,1,Saturday
+2019-01-13,Health and beauty,374.409,9,1,13,1,Sunday
+2019-01-14,Health and beauty,600.0645,11,3,14,1,Monday
+2019-01-15,Health and beauty,1294.9755,17,2,15,1,Tuesday
+2019-01-16,Health and beauty,0.0,0,0,16,1,Wednesday
+2019-01-17,Health and beauty,131.922,2,1,17,1,Thursday
+2019-01-18,Health and beauty,41.391,1,1,18,1,Friday
+2019-01-19,Health and beauty,0.0,0,0,19,1,Saturday
+2019-01-20,Health and beauty,704.088,11,2,20,1,Sunday
+2019-01-21,Health and beauty,1015.6965,13,2,21,1,Monday
+2019-01-22,Health and beauty,544.1835,12,3,22,1,Tuesday
+2019-01-23,Health and beauty,1540.371,21,4,23,1,Wednesday
+2019-01-24,Health and beauty,406.875,5,1,24,1,Thursday
+2019-01-25,Health and beauty,1554.1155,23,4,25,1,Friday
+2019-01-26,Health and beauty,762.048,12,2,26,1,Saturday
+2019-01-27,Health and beauty,892.9200000000001,12,2,27,1,Sunday
+2019-01-28,Health and beauty,2532.4215,34,6,28,1,Monday
+2019-01-29,Health and beauty,42.3675,1,1,29,1,Tuesday
+2019-01-30,Health and beauty,0.0,0,0,30,1,Wednesday
+2019-01-31,Health and beauty,0.0,0,0,31,1,Thursday
+2019-02-01,Health and beauty,326.256,4,1,1,2,Friday
+2019-02-02,Health and beauty,19.2465,1,1,2,2,Saturday
+2019-02-03,Health and beauty,0.0,0,0,3,2,Sunday
+2019-02-04,Health and beauty,130.8825,9,1,4,2,Monday
+2019-02-05,Health and beauty,1580.0295,22,3,5,2,Tuesday
+2019-02-06,Health and beauty,792.9075,24,4,6,2,Wednesday
+2019-02-07,Health and beauty,1371.615,18,2,7,2,Thursday
+2019-02-08,Health and beauty,273.0525,7,1,8,2,Friday
+2019-02-09,Health and beauty,888.405,10,1,9,2,Saturday
+2019-02-10,Health and beauty,70.287,2,1,10,2,Sunday
+2019-02-11,Health and beauty,794.6505,9,1,11,2,Monday
+2019-02-12,Health and beauty,160.209,6,1,12,2,Tuesday
+2019-02-13,Health and beauty,0.0,0,0,13,2,Wednesday
+2019-02-14,Health and beauty,536.4449999999999,7,3,14,2,Thursday
+2019-02-15,Health and beauty,1594.6560000000002,31,5,15,2,Friday
+2019-02-16,Health and beauty,300.573,6,1,16,2,Saturday
+2019-02-17,Health and beauty,290.0835,3,1,17,2,Sunday
+2019-02-18,Health and beauty,216.09,6,2,18,2,Monday
+2019-02-19,Health and beauty,449.7675,13,2,19,2,Tuesday
+2019-02-20,Health and beauty,689.4300000000001,15,2,20,2,Wednesday
+2019-02-21,Health and beauty,564.9314999999999,8,2,21,2,Thursday
+2019-02-22,Health and beauty,0.0,0,0,22,2,Friday
+2019-02-23,Health and beauty,75.474,4,1,23,2,Saturday
+2019-02-24,Health and beauty,53.34,5,1,24,2,Sunday
+2019-02-25,Health and beauty,825.6990000000001,15,3,25,2,Monday
+2019-02-26,Health and beauty,628.173,6,1,26,2,Tuesday
+2019-02-27,Health and beauty,1793.652,32,4,27,2,Wednesday
+2019-02-28,Health and beauty,176.4,3,1,28,2,Thursday
+2019-03-01,Health and beauty,192.654,5,2,1,3,Friday
+2019-03-02,Health and beauty,860.4014999999999,10,2,2,3,Saturday
+2019-03-03,Health and beauty,532.1715,14,3,3,3,Sunday
+2019-03-04,Health and beauty,1432.7355,24,4,4,3,Monday
+2019-03-05,Health and beauty,1639.911,31,5,5,3,Tuesday
+2019-03-06,Health and beauty,83.727,1,1,6,3,Wednesday
+2019-03-07,Health and beauty,146.9475,9,1,7,3,Thursday
+2019-03-08,Health and beauty,803.628,12,2,8,3,Friday
+2019-03-09,Health and beauty,762.552,14,2,9,3,Saturday
+2019-03-10,Health and beauty,860.475,10,1,10,3,Sunday
+2019-03-11,Health and beauty,850.227,16,3,11,3,Monday
+2019-03-12,Health and beauty,1023.6765,18,4,12,3,Tuesday
+2019-03-13,Health and beauty,356.78999999999996,20,2,13,3,Wednesday
+2019-03-14,Health and beauty,867.09,10,1,14,3,Thursday
+2019-03-15,Health and beauty,625.7475,20,4,15,3,Friday
+2019-03-16,Health and beauty,32.277,2,1,16,3,Saturday
+2019-03-17,Health and beauty,0.0,0,0,17,3,Sunday
+2019-03-18,Health and beauty,0.0,0,0,18,3,Monday
+2019-03-19,Health and beauty,500.8605,11,2,19,3,Tuesday
+2019-03-20,Health and beauty,0.0,0,0,20,3,Wednesday
+2019-03-21,Health and beauty,0.0,0,0,21,3,Thursday
+2019-03-22,Health and beauty,0.0,0,0,22,3,Friday
+2019-03-23,Health and beauty,461.328,8,1,23,3,Saturday
+2019-03-24,Health and beauty,435.12,5,1,24,3,Sunday
+2019-03-25,Health and beauty,49.77,3,1,25,3,Monday
+2019-03-26,Health and beauty,563.409,16,4,26,3,Tuesday
+2019-03-27,Health and beauty,272.664,8,1,27,3,Wednesday
+2019-03-28,Health and beauty,74.088,7,1,28,3,Thursday
+2019-03-29,Health and beauty,2809.422,37,5,29,3,Friday
+2019-03-30,Health and beauty,1970.6399999999999,23,3,30,3,Saturday
+2019-01-01,Home and lifestyle,399.756,8,1,1,1,Tuesday
+2019-01-02,Home and lifestyle,0.0,0,0,2,1,Wednesday
+2019-01-03,Home and lifestyle,750.0675000000001,11,2,3,1,Thursday
+2019-01-04,Home and lifestyle,373.17,10,1,4,1,Friday
+2019-01-05,Home and lifestyle,1119.8565,22,4,5,1,Saturday
+2019-01-06,Home and lifestyle,755.958,12,2,6,1,Sunday
+2019-01-07,Home and lifestyle,432.663,19,2,7,1,Monday
+2019-01-08,Home and lifestyle,468.7515,9,3,8,1,Tuesday
+2019-01-09,Home and lifestyle,234.885,13,2,9,1,Wednesday
+2019-01-10,Home and lifestyle,493.794,6,1,10,1,Thursday
+2019-01-11,Home and lifestyle,608.076,6,1,11,1,Friday
+2019-01-12,Home and lifestyle,1399.1145000000001,17,2,12,1,Saturday
+2019-01-13,Home and lifestyle,255.1815,3,1,13,1,Sunday
+2019-01-14,Home and lifestyle,0.0,0,0,14,1,Monday
+2019-01-15,Home and lifestyle,1937.4285,25,3,15,1,Tuesday
+2019-01-16,Home and lifestyle,1670.97,20,2,16,1,Wednesday
+2019-01-17,Home and lifestyle,921.8685,14,3,17,1,Thursday
+2019-01-18,Home and lifestyle,182.952,9,1,18,1,Friday
+2019-01-19,Home and lifestyle,1121.442,20,3,19,1,Saturday
+2019-01-20,Home and lifestyle,1739.661,23,4,20,1,Sunday
+2019-01-21,Home and lifestyle,952.371,12,2,21,1,Monday
+2019-01-22,Home and lifestyle,1009.0709999999999,17,3,22,1,Tuesday
+2019-01-23,Home and lifestyle,726.747,10,2,23,1,Wednesday
+2019-01-24,Home and lifestyle,718.6514999999999,9,3,24,1,Thursday
+2019-01-25,Home and lifestyle,419.937,7,2,25,1,Friday
+2019-01-26,Home and lifestyle,107.31,4,1,26,1,Saturday
+2019-01-27,Home and lifestyle,863.772,21,4,27,1,Sunday
+2019-01-28,Home and lifestyle,293.202,4,1,28,1,Monday
+2019-01-29,Home and lifestyle,458.6925,5,1,29,1,Tuesday
+2019-01-30,Home and lifestyle,79.3905,6,2,30,1,Wednesday
+2019-01-31,Home and lifestyle,0.0,0,0,31,1,Thursday
+2019-02-01,Home and lifestyle,763.4655,9,1,1,2,Friday
+2019-02-02,Home and lifestyle,906.339,10,2,2,2,Saturday
+2019-02-03,Home and lifestyle,1461.558,17,2,3,2,Sunday
+2019-02-04,Home and lifestyle,748.755,10,2,4,2,Monday
+2019-02-05,Home and lifestyle,163.233,6,1,5,2,Tuesday
+2019-02-06,Home and lifestyle,423.8745,11,2,6,2,Wednesday
+2019-02-07,Home and lifestyle,1112.8215,24,3,7,2,Thursday
+2019-02-08,Home and lifestyle,431.655,14,3,8,2,Friday
+2019-02-09,Home and lifestyle,708.792,16,3,9,2,Saturday
+2019-02-10,Home and lifestyle,349.062,8,2,10,2,Sunday
+2019-02-11,Home and lifestyle,950.0505,11,3,11,2,Monday
+2019-02-12,Home and lifestyle,633.99,10,1,12,2,Tuesday
+2019-02-13,Home and lifestyle,0.0,0,0,13,2,Wednesday
+2019-02-14,Home and lifestyle,0.0,0,0,14,2,Thursday
+2019-02-15,Home and lifestyle,680.9565,13,2,15,2,Friday
+2019-02-16,Home and lifestyle,0.0,0,0,16,2,Saturday
+2019-02-17,Home and lifestyle,745.836,8,1,17,2,Sunday
+2019-02-18,Home and lifestyle,216.846,6,1,18,2,Monday
+2019-02-19,Home and lifestyle,0.0,0,0,19,2,Tuesday
+2019-02-20,Home and lifestyle,169.73250000000002,3,2,20,2,Wednesday
+2019-02-21,Home and lifestyle,0.0,0,0,21,2,Thursday
+2019-02-22,Home and lifestyle,313.09950000000003,6,3,22,2,Friday
+2019-02-23,Home and lifestyle,0.0,0,0,23,2,Saturday
+2019-02-24,Home and lifestyle,1223.607,18,3,24,2,Sunday
+2019-02-25,Home and lifestyle,430.71,5,1,25,2,Monday
+2019-02-26,Home and lifestyle,0.0,0,0,26,2,Tuesday
+2019-02-27,Home and lifestyle,0.0,0,0,27,2,Wednesday
+2019-02-28,Home and lifestyle,0.0,0,0,28,2,Thursday
+2019-03-01,Home and lifestyle,72.933,2,1,1,3,Friday
+2019-03-02,Home and lifestyle,2112.9255,28,3,2,3,Saturday
+2019-03-03,Home and lifestyle,1756.9335,31,4,3,3,Sunday
+2019-03-04,Home and lifestyle,552.111,13,2,4,3,Monday
+2019-03-05,Home and lifestyle,1450.134,24,3,5,3,Tuesday
+2019-03-06,Home and lifestyle,642.474,9,2,6,3,Wednesday
+2019-03-07,Home and lifestyle,519.645,12,4,7,3,Thursday
+2019-03-08,Home and lifestyle,1165.962,16,2,8,3,Friday
+2019-03-09,Home and lifestyle,383.523,7,1,9,3,Saturday
+2019-03-10,Home and lifestyle,1026.837,16,2,10,3,Sunday
+2019-03-11,Home and lifestyle,766.038,15,3,11,3,Monday
+2019-03-12,Home and lifestyle,493.4895,11,2,12,3,Tuesday
+2019-03-13,Home and lifestyle,536.844,8,1,13,3,Wednesday
+2019-03-14,Home and lifestyle,590.6669999999999,10,2,14,3,Thursday
+2019-03-15,Home and lifestyle,746.3294999999999,19,3,15,3,Friday
+2019-03-16,Home and lifestyle,99.75,4,1,16,3,Saturday
+2019-03-17,Home and lifestyle,431.97,13,2,17,3,Sunday
+2019-03-18,Home and lifestyle,752.598,16,3,18,3,Monday
+2019-03-19,Home and lifestyle,578.046,12,3,19,3,Tuesday
+2019-03-20,Home and lifestyle,1896.783,20,3,20,3,Wednesday
+2019-03-21,Home and lifestyle,319.788,9,1,21,3,Thursday
+2019-03-22,Home and lifestyle,888.762,17,3,22,3,Friday
+2019-03-23,Home and lifestyle,1032.108,15,3,23,3,Saturday
+2019-03-24,Home and lifestyle,1461.915,17,5,24,3,Sunday
+2019-03-25,Home and lifestyle,0.0,0,0,25,3,Monday
+2019-03-26,Home and lifestyle,116.1405,9,1,26,3,Tuesday
+2019-03-27,Home and lifestyle,93.114,2,1,27,3,Wednesday
+2019-03-28,Home and lifestyle,0.0,0,0,28,3,Thursday
+2019-03-29,Home and lifestyle,228.123,3,1,29,3,Friday
+2019-03-30,Home and lifestyle,216.846,6,1,30,3,Saturday
+2019-01-01,Sports and travel,1143.387,26,4,1,1,Tuesday
+2019-01-02,Sports and travel,591.7905000000001,15,3,2,1,Wednesday
+2019-01-03,Sports and travel,98.049,1,1,3,1,Thursday
+2019-01-04,Sports and travel,146.223,3,1,4,1,Friday
+2019-01-05,Sports and travel,0.0,0,0,5,1,Saturday
+2019-01-06,Sports and travel,287.385,5,2,6,1,Sunday
+2019-01-07,Sports and travel,647.5034999999999,10,2,7,1,Monday
+2019-01-08,Sports and travel,510.699,12,4,8,1,Tuesday
+2019-01-09,Sports and travel,1101.66,18,2,9,1,Wednesday
+2019-01-10,Sports and travel,1476.384,22,3,10,1,Thursday
+2019-01-11,Sports and travel,528.822,6,2,11,1,Friday
+2019-01-12,Sports and travel,564.795,13,2,12,1,Saturday
+2019-01-13,Sports and travel,792.393,13,2,13,1,Sunday
+2019-01-14,Sports and travel,36.5505,1,1,14,1,Monday
+2019-01-15,Sports and travel,730.821,13,2,15,1,Tuesday
+2019-01-16,Sports and travel,1021.125,18,4,16,1,Wednesday
+2019-01-17,Sports and travel,976.8254999999999,17,4,17,1,Thursday
+2019-01-18,Sports and travel,1417.5315,15,2,18,1,Friday
+2019-01-19,Sports and travel,1240.1025,18,4,19,1,Saturday
+2019-01-20,Sports and travel,543.9,6,2,20,1,Sunday
+2019-01-21,Sports and travel,103.0365,1,1,21,1,Monday
+2019-01-22,Sports and travel,0.0,0,0,22,1,Tuesday
+2019-01-23,Sports and travel,942.9,10,1,23,1,Wednesday
+2019-01-24,Sports and travel,1776.789,26,3,24,1,Thursday
+2019-01-25,Sports and travel,877.4324999999999,15,3,25,1,Friday
+2019-01-26,Sports and travel,741.615,15,2,26,1,Saturday
+2019-01-27,Sports and travel,320.0925,15,2,27,1,Sunday
+2019-01-28,Sports and travel,1417.9095,17,2,28,1,Monday
+2019-01-29,Sports and travel,639.7545,25,4,29,1,Tuesday
+2019-01-30,Sports and travel,183.939,3,2,30,1,Wednesday
+2019-01-31,Sports and travel,807.6075000000001,16,3,31,1,Thursday
+2019-02-01,Sports and travel,510.972,7,1,1,2,Friday
+2019-02-02,Sports and travel,432.768,8,1,2,2,Saturday
+2019-02-03,Sports and travel,1561.9904999999999,27,5,3,2,Sunday
+2019-02-04,Sports and travel,226.065,5,1,4,2,Monday
+2019-02-05,Sports and travel,271.509,5,2,5,2,Tuesday
+2019-02-06,Sports and travel,0.0,0,0,6,2,Wednesday
+2019-02-07,Sports and travel,58.5375,2,2,7,2,Thursday
+2019-02-08,Sports and travel,2264.073,27,4,8,2,Friday
+2019-02-09,Sports and travel,233.52,10,1,9,2,Saturday
+2019-02-10,Sports and travel,146.328,4,1,10,2,Sunday
+2019-02-11,Sports and travel,397.992,4,1,11,2,Monday
+2019-02-12,Sports and travel,150.423,2,1,12,2,Tuesday
+2019-02-13,Sports and travel,171.003,10,2,13,2,Wednesday
+2019-02-14,Sports and travel,582.2355,10,2,14,2,Thursday
+2019-02-15,Sports and travel,170.6565,4,2,15,2,Friday
+2019-02-16,Sports and travel,545.055,10,1,16,2,Saturday
+2019-02-17,Sports and travel,1867.614,25,3,17,2,Sunday
+2019-02-18,Sports and travel,0.0,0,0,18,2,Monday
+2019-02-19,Sports and travel,470.988,7,1,19,2,Tuesday
+2019-02-20,Sports and travel,335.895,10,1,20,2,Wednesday
+2019-02-21,Sports and travel,207.48,2,1,21,2,Thursday
+2019-02-22,Sports and travel,958.9965,17,2,22,2,Friday
+2019-02-23,Sports and travel,429.1665,7,1,23,2,Saturday
+2019-02-24,Sports and travel,365.085,6,1,24,2,Sunday
+2019-02-25,Sports and travel,639.6495,7,3,25,2,Monday
+2019-02-26,Sports and travel,458.4405,5,2,26,2,Tuesday
+2019-02-27,Sports and travel,353.1675,5,1,27,2,Wednesday
+2019-02-28,Sports and travel,0.0,0,0,28,2,Thursday
+2019-03-01,Sports and travel,0.0,0,0,1,3,Friday
+2019-03-02,Sports and travel,1561.9695,26,6,2,3,Saturday
+2019-03-03,Sports and travel,0.0,0,0,3,3,Sunday
+2019-03-04,Sports and travel,90.699,7,1,4,3,Monday
+2019-03-05,Sports and travel,1342.761,17,2,5,3,Tuesday
+2019-03-06,Sports and travel,1453.1055,30,4,6,3,Wednesday
+2019-03-07,Sports and travel,0.0,0,0,7,3,Thursday
+2019-03-08,Sports and travel,0.0,0,0,8,3,Friday
+2019-03-09,Sports and travel,1877.9564999999998,26,4,9,3,Saturday
+2019-03-10,Sports and travel,410.151,8,2,10,3,Sunday
+2019-03-11,Sports and travel,471.6495,14,2,11,3,Monday
+2019-03-12,Sports and travel,1133.748,11,2,12,3,Tuesday
+2019-03-13,Sports and travel,153.048,2,1,13,3,Wednesday
+2019-03-14,Sports and travel,1188.0645,16,3,14,3,Thursday
+2019-03-15,Sports and travel,1065.372,11,2,15,3,Friday
+2019-03-16,Sports and travel,1048.6035,19,3,16,3,Saturday
+2019-03-17,Sports and travel,1151.0729999999999,16,2,17,3,Sunday
+2019-03-18,Sports and travel,174.615,5,1,18,3,Monday
+2019-03-19,Sports and travel,937.818,9,1,19,3,Tuesday
+2019-03-20,Sports and travel,1598.4045,32,4,20,3,Wednesday
+2019-03-21,Sports and travel,207.858,4,1,21,3,Thursday
+2019-03-22,Sports and travel,1818.4845,25,4,22,3,Friday
+2019-03-23,Sports and travel,162.75,10,1,23,3,Saturday
+2019-03-24,Sports and travel,207.21749999999997,10,2,24,3,Sunday
+2019-03-25,Sports and travel,195.951,2,1,25,3,Monday
+2019-03-26,Sports and travel,41.076,1,1,26,3,Tuesday
+2019-03-27,Sports and travel,588.357,6,1,27,3,Wednesday
+2019-03-28,Sports and travel,0.0,0,0,28,3,Thursday
+2019-03-29,Sports and travel,0.0,0,0,29,3,Friday
+2019-03-30,Sports and travel,765.4604999999999,12,2,30,3,Saturday
