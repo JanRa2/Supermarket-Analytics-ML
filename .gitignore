@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets - keep locally, don't upload to GitHub
+dataset/favorita/
+
+# Python virtual environment
+.venv/
